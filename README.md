@@ -13,8 +13,8 @@ I'm a beginner developer passionate about learning to code and building my first
 * **Tools:** Git, GitHub, VS Code
 
 ## 🌱 Projects I'm Working On
-* **Portfolio**: A simple [e.g., To-Do list, calculator, personal website] to practice the basics of [Language/Framework].
-* **Quote Generator**: Learning how to interact with APIs by building a [e.g., weather app, random quote generator].
+* **Portfolio**: A simple personal website to practice the basics of HTML/CSS, JavaScript.
+* **Quote Generator**: Learning how to interact with APIs by building a random quote generator.
 
 ## 📫 Let's Connect!
 I'm always open to feedback, advice, or just chatting with fellow developers.
